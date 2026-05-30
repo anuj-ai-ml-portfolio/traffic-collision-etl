@@ -1,0 +1,5 @@
+# Inherit everything from production
+-r requirements.txt
+
+# Local-only big data framework testing
+pyspark==4.1.1

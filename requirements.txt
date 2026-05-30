@@ -1,0 +1,11 @@
+# Core Data Science & EDA (Used in your notebooks)
+pandas==2.2.2
+numpy==1.26.4
+
+# Visualization (Used in your notebooks)
+matplotlib==3.8.4
+seaborn==0.13.2
+
+# AWS Utilities (Optional: Useful if you do any local S3 testing)
+boto3==1.34.100
+s3fs==2024.3.1
