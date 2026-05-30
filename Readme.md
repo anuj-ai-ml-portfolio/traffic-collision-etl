@@ -105,3 +105,5 @@ spark-submit \
 
 * **Master (YARN):** Delegates resource allocation dynamically across EMR Core and Task worker nodes.
 * **Deploy Mode (Cluster):** Launches the driver process directly on a cluster node, ensuring that your client machine can disconnected safely without killing the cloud data pipeline execution lifecycle.
+
+* **DataSet** : https://www.kaggle.com/datasets/alexgude/california-traffic-collision-data-from-switrs
